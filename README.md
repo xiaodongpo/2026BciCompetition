@@ -1,4 +1,4 @@
-# EEG Cognitive State Decoding for Industrial BCI — 2026 Competition-队长不让叫南脑一号队
+# 2026脑机接口大赛工业场景脑电认知状态解码赛道-二等奖-队长不让叫南脑一号队
 
 [完整复现指南](docs/reproducibility.md) · [完整项目报告](docs/Technical_Proposal.md) 
 
